@@ -70,11 +70,11 @@ jupyter notebook analysis.ipynb
 
 Restart the notebook kernel and run all cells in order. The notebook writes outputs to `results/`, including the compressed master dataset. Set the `NBA_DATA_DIR` environment variable to point to another folder containing both inputs. Re-running with an updated source release can change the results. The saved manifest records the original execution environment.
 
-## Credits and project origin
+## Project credits
 
 **Group members** — Ryan Yu, Carmel Tong, and Carter Hooper.
 
-The project began in USC DSO 478 in November 2026. This portfolio edition was prepared in December 2026. It presents the executed version 2 study with portable paths and materials for public readers.
+This portfolio edition was prepared in December 2026. It presents the executed version 2 study with portable paths and materials for public readers.
 
 OpenAI Codex assisted with data preparation, code, execution, literature checking, analytical writing, and portfolio preparation. The notebook documents development corrections and the exploratory revision.
 
