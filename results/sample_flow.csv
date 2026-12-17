@@ -1,0 +1,8 @@
+Step,Retained pairs,Removed at step
+"All regular-season player records, 2016–17 to 2025–26",254961,0
+Exclude 2019–20 and 2020–21,209514,45447
+Both current and immediate next record have valid box scores,202652,6862
+At least 10 valid earlier games and normal minutes >= 15,129668,72984
+Both games have defined true shooting,127435,2233
+0–6 full rest days and same team,123045,4390
+Available age 18–50 and target home/away,123045,0

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+data/raw/*.csv
+data/raw/*.zip
+results/cleaned_player_game_pairs.csv
+results/cleaned_player_game_pairs.csv.gz
+*.tmp
+~$*
+.env
+.env.*

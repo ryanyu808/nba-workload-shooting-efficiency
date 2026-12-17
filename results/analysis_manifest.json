@@ -1,0 +1,68 @@
+{
+  "analysis_date": "2026-11-19",
+  "raw_file": "PlayerStatisticsExtended.csv",
+  "raw_rows": 845813,
+  "raw_sha256": "d52631597021048eb29c5905afcb54cc35d0643189da2aa5893c9eb2fb7f61d5",
+  "recovered_team_ids": 26018,
+  "metadata_file": "Players.csv",
+  "metadata_sha256": "e7d530faa10368a0c8fad6ab111a86f0adc6bfdecbda27945f802afe11bf3858",
+  "metadata_kaggle_version": 553,
+  "source_window": [
+    2016,
+    2025
+  ],
+  "excluded_season_starts": [
+    2019,
+    2020
+  ],
+  "sample_pairs": 123045,
+  "players": 872,
+  "train_pairs": 92582,
+  "holdout_pairs": 30463,
+  "random_state": 478,
+  "versions": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1"
+  },
+  "tree_best_params": {
+    "max_depth": 4,
+    "min_samples_leaf": 200
+  },
+  "version": 2,
+  "primary_exposure": "extra_positive10",
+  "specification": "next_ts_pp ~ extra_positive10 + shortfall10 + normal_minutes + previous_ts_pp + rest_days + age + target_home + C(season_start)",
+  "interaction_specification": "next_ts_pp ~ extra_positive10 + shortfall10 + normal_minutes + previous_ts_pp + rest_days + age + target_home + C(season_start) + back_to_back + extra_positive10:back_to_back + shortfall10:back_to_back",
+  "evaluation_sample_previously_used_in_v1": true,
+  "main_workload_coefficient_pp_per_10_min": 0.07375940975489106,
+  "main_workload_ci": [
+    -0.30999977723657757,
+    0.45751859674635975
+  ],
+  "main_workload_p": 0.7060917233772195,
+  "main_r_squared": 0.009319384012581255,
+  "interaction_difference": [
+    -0.19386647362618636,
+    -1.1385371688149708,
+    0.750804221562598,
+    0.6872045662268582
+  ],
+  "zero_rest_slope": [
+    -0.08534186996170598,
+    -0.9688863547129758,
+    0.7982026147895638,
+    0.8496847490890633
+  ],
+  "rested_slope": [
+    0.10852460366448038,
+    -0.30246644467665873,
+    0.5195156520056196,
+    0.6044083677235059
+  ],
+  "interaction_p": 0.6872045662268582,
+  "holdout_workload_rmse_improvement": 0.003571605730552818
+}

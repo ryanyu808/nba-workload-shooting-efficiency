@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please credit the group and the original data provider when referring to this project."
+title: "NBA Workload and Next-Game Shooting Efficiency"
+authors:
+  - family-names: "Yu"
+    given-names: "Ryan"
+  - family-names: "Tong"
+    given-names: "Carmel"
+  - family-names: "Hooper"
+    given-names: "Carter"
+date-released: 2026-12-16
+version: "2.0-portfolio"
+url: "https://github.com/ryanyu808/nba-workload-shooting-efficiency"
+abstract: "An exploratory group study of player-relative NBA minutes and next-appearance true shooting, with multiple linear regression, a consecutive-night interaction, and a regression tree benchmark."
